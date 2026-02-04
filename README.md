@@ -23,7 +23,7 @@ PowerShell + WPFによるサイバーパンク風デスクトップウィジェ�
 
 ## スクリーンショット
 
-<!-- スクリーンショットを追加してください -->
+![Cyberpunk Desktop Widgets](screenshot.png)
 
 ## インストール
 
