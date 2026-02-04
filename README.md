@@ -29,7 +29,7 @@ PowerShell + WPFによるサイバーパンク風デスクトップウィジェ�
 
 ```powershell
 # リポジトリをクローン
-git clone https://github.com/YOUR_USERNAME/desktop_widget.git
+git clone https://github.com/0x6d61/desktop_widget.git
 cd desktop_widget
 ```
 
