@@ -1,0 +1,21 @@
+# PowerShell
+*.ps1xml
+
+# Test results
+TestResults/
+*.xml
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temp files
+*.tmp
+*.log
+*.bak
