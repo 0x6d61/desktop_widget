@@ -127,7 +127,7 @@ MIT License - 詳細は [LICENSE](LICENSE) を参照
 
 ## 作者
 
-koba1
+0x6d61
 
 ## 貢献
 
